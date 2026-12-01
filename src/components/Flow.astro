@@ -15,7 +15,6 @@ const { title, steps, loops = false } = Astro.props;
         {steps.map((s) => (
           <li>
             <b>{s.step}</b>
-            {s.note && <span>{s.note}</span>}
           </li>
         ))}
       </ol>

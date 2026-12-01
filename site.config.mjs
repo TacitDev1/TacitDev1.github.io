@@ -2,13 +2,13 @@
 export default {
   name: 'Christoph van Aswegen',
   kicker: 'Projects',
-  intro: 'A few things I have built. The three tools have working demos on invented data, and their code is public.',
+  intro: 'A few things I have built.',
   description:
     'Projects by Christoph van Aswegen: a marketing engine run by AI agents, a service desk wallboard, an SAP knowledge hub and the ETZ Global website.',
 
   // GitHub username that hosts this site and the template repos. While this is
   // empty, demo and code buttons stay hidden and the site URL is a placeholder.
-  // The company website's source is never public: that project has no repo link.
+  // The project code is private: the site never links to it.
   githubUser: 'TacitDev1',
 
   // Optional contact links. Leave '' to hide.
@@ -27,8 +27,7 @@ export default {
 
   // Broad summary from the CV.
   background: [
-    'I am an SAP Security and Fiori consultant based in Cape Town, working remotely on SAP S/4HANA for clients in the US. The work covers roles and authorizations, the Fiori launchpad and SAP Build Work Zone, single sign-on, and release upgrades. I started in ABAP development and still write ABAP and SAPUI5.',
-    'I also run the company’s Jira Service Management desks: onboarding clients, automation, SLAs, and the support teams’ workload.',
+    'Based in Cape Town, working remotely on SAP S/4HANA for US clients. ABAP background. I also run the company’s Jira service desks.',
   ],
   credentials: [
     'SAP Certified Security Administrator (2026)',

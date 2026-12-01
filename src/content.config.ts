@@ -25,7 +25,7 @@ const projects = defineCollection({
     parent: z.string().optional(),
     // shown in a box right under the title
     notice: z.string().optional(),
-    // Set live: true once the template repo and its demo are public.
+    // Set live: true once the demo is hosted. The code itself is private.
     live: z.boolean().default(false),
     repo: z.string().optional(),
     demoPath: z.string().optional(),
