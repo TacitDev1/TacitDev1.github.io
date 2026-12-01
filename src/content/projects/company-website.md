@@ -1,5 +1,5 @@
 ---
-order: 4
+order: 6
 title: ETZ Global website
 tagline: 'The company website, rebuilt from WordPress as a fast static site in five languages.'
 summary: 'Rebuilt the company website from WordPress as a fast static site in five languages.'
